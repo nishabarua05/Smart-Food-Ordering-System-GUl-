@@ -1,0 +1,60 @@
+Food: Burger
+Quantity: 2
+Total Bill: Tk. 300
+----------------------
+Food: Sandwich
+Quantity: 2
+Total Bill: Tk. 200
+----------------------
+Food: Sandwich
+Quantity: 2
+Total Bill: Tk. 200
+----------------------
+Food: Pizza
+Quantity: 1
+Total Bill: Tk. 300
+----------------------
+Food: Sandwich
+Quantity: 2
+Total Bill: Tk. 200
+----------------------
+Food: Pizza
+Quantity: 2
+Total Bill: Tk. 600
+----------------------
+Food: Burger
+Quantity: 2
+Total Bill: Tk. 300
+----------------------
+Food: Pizza
+Quantity: 1
+Total Bill: Tk. 300
+----------------------
+Food: Burger
+Quantity: 2
+Total Bill: Tk. 300
+----------------------
+Food: Burger
+Quantity: 2
+Total Bill: Tk. 300
+----------------------
+Food: Sandwich
+Quantity: 3
+Total Bill: Tk. 300
+----------------------
+Food: Burger
+Quantity: 2
+Total Bill: Tk. 300
+----------------------
+Food: Sandwich
+Quantity: 1
+Total Bill: Tk. 100
+----------------------
+Food: Pizza
+Quantity: 3
+Total Bill: Tk. 900
+----------------------
+Food: Sandwich
+Quantity: 1
+Total Bill: Tk. 100
+----------------------
